@@ -1,0 +1,16 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "kyiv:overcast_fog"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 45.0,
+        "fog_end": 150.0,
+        "fog_color": "#8E99A2",
+        "render_distance_type": "fixed"
+      }
+    }
+  }
+}
